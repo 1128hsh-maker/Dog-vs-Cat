@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 2b516b20e3703374a830182b1a0964a3
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - NomalCat: {instanceID: 0}
+  - FatCat: {instanceID: 0}
+  - PirateCat: {instanceID: 0}
+  - ReStart: {instanceID: 0}
+  - levelfront: {instanceID: 0}
+  - LevelText: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
